@@ -1,3 +1,4 @@
+```text
 --- Profile Card ---
 Name: Sofo Makievi
 Nationality: Georgian
@@ -7,4 +8,4 @@ Sessions done: 1
 Sessions done: 2
 string
 number
-boolean
+boolean```
